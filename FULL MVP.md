@@ -7,6 +7,7 @@ Here’s your **final, production-ready MVP build plan** — complete, minimal, 
 # ⚡ GES Restaurant Stock Management System — Simple MVP Plan (Spring Boot + Vite React)
 
 **Goal:**
+
 Build a minimal yet complete system with:
 
 - Stock, Supplier, Purchase, Usage, Expense modules
